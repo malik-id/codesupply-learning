@@ -16,6 +16,10 @@ Materi pengayaan teknis berbahasa Indonesia untuk memahami rantai pasok perangka
 | 07 | [Open Source Licensing](modules/07-open-source-licensing.md) | Lisensi software dan data terbuka |
 | 08 | [CodeSupply Ecosystem](modules/08-codesupply-ecosystem.md) | Program, konsorsium, metadata terfederasi |
 
+## Pendalaman ekosistem teknologi
+
+Lanjutkan setelah Modul 01–08 ke [Existing Technology and Ecosystem Study](ecosystem-study/README.md): AboutCode, BANG, GrimoireLab, teknologi pendukung, matriks perbandingan, praktikum observasi metadata, serta [rencana belajar tim](ecosystem-study/06-rencana-belajar.md). Materi tambahan ini diadaptasi dari pembelajaran dengan bantuan GenAI dan hanya untuk pembelajaran internal.
+
 ## Cara belajar bersama
 
 1. Pelajari modul secara berurutan dan buka dokumentasi resmi yang dirujuk.

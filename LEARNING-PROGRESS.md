@@ -36,3 +36,7 @@ Gunakan tabel ini sebagai catatan internal. Ganti `Belum diperiksa` setelah angg
 | Evaluasi akhir | Belum diperiksa | Belum diperiksa | Belum diperiksa |
 
 Gunakan Issues untuk pertanyaan pembelajaran. Jangan menyimpan data sensitif atau substansi pengajuan yang dihasilkan AI. Catatan praktikum dibuat sendiri oleh setiap anggota.
+
+## Pendalaman ekosistem teknologi
+
+Materi lanjutan tersedia di [Existing Technology and Ecosystem Study](ecosystem-study/README.md). Gunakan [checklist dan matriks progres pendalaman](ecosystem-study/06-rencana-belajar.md) untuk mencatat hasil individual; belum ada hasil praktikum yang diasumsikan selesai.
