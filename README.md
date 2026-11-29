@@ -2,7 +2,7 @@
 
 Materi pengayaan teknis berbahasa Indonesia untuk memahami rantai pasok perangkat lunak dan ekosistem metadata terbuka.
 
-> **Status materi:** dokumentasi pembelajaran internal yang diadaptasi dari Modul 01-08 dalam percakapan ChatGPT. Materi ini bukan kurikulum resmi NLnet, bukan proposal hibah, dan bukan luaran proyek yang didanai NLnet.
+> **Status materi:** dokumentasi pembelajaran internal yang diadaptasi dari Modul 01-08.
 ## Daftar modul
 
 | Modul | Materi | Fokus |
